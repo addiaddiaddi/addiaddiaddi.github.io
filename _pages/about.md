@@ -1,5 +1,5 @@
 ---
-layout: minimal-home
+layout: minimal
 permalink: /
 title: Addison Spiegel
 redirect_from:

@@ -28,6 +28,11 @@
         margin-bottom: 2rem;
       }
 
+      nav {
+        display: flex;
+        gap: 1rem;
+      }
+
       h1 {
         margin: 0;
         font-size: 1.25rem;
@@ -54,7 +59,14 @@
     <main>
       <header>
         <h1>{{ page.title | escape }}</h1>
-        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+        <nav aria-label="Site">
+          {% if page.url == '/' %}
+          <a href="{{ '/cv/' | relative_url }}">CV</a>
+          <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+          {% else %}
+          <a href="{{ '/' | relative_url }}">Home</a>
+          {% endif %}
+        </nav>
       </header>
       {{ content }}
     </main>
