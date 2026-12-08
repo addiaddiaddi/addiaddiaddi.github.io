@@ -65,6 +65,12 @@
   line-height: 1.6;
 }
 
+.post-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .posts-article article h2 {
   margin: 2.35rem 0 0.65rem;
   font: 400 1.75rem/1.2 Charter, Georgia, serif;
