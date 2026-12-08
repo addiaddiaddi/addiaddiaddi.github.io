@@ -6,6 +6,10 @@
     <title>{{ page.title | escape }}</title>
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <style>
+      html {
+        scrollbar-gutter: stable both-edges;
+      }
+
       body {
         margin: 0;
         background: #fff;
@@ -22,7 +26,7 @@
       header {
         display: flex;
         flex-wrap: wrap;
-        align-items: baseline;
+        align-items: center;
         justify-content: space-between;
         gap: 0.5rem 1.5rem;
         margin-bottom: 2rem;
@@ -63,21 +67,9 @@
         font-display: swap;
       }
 
-      body {
-        font: 400 1rem/1.65 Inter, system-ui, sans-serif;
-      }
-
-      main {
-        max-width: 36rem;
-      }
-
-      header {
-        margin-block-end: 2.5rem;
-      }
-
-      h1 {
-        font-size: 1.375rem;
-        font-weight: 650;
+      .page-content {
+        font-family: Inter, system-ui, sans-serif;
+        line-height: 1.65;
       }
 
       h2 {
@@ -130,7 +122,9 @@
           {% endif %}
         </nav>
       </header>
-      {{ content }}
+      <div class="page-content">
+        {{ content }}
+      </div>
     </main>
   </body>
 </html>
