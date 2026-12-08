@@ -18,7 +18,7 @@ redirect_from:
 - Developed a white-hat exploit on Curve Finance to safeguard $6m in user funds
 - Created an OTC exchange for Pocket Network tokens that handled $50m in volume
 
-## MIT
+## MIT 6-3 ’27
 
 ### Internships
 
