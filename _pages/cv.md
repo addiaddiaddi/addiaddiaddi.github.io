@@ -1,6 +1,6 @@
 ---
 layout: minimal
-title: CV
+title: Past Work
 permalink: /cv/
 redirect_from:
   - /resume
