@@ -1,0 +1,88 @@
+.posts-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid #ddd;
+}
+
+.posts-entry {
+  display: grid;
+  grid-template-columns: 6.25rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-block-end: 1px solid #ddd;
+}
+
+.posts-entry time,
+.post-intro time {
+  color: #555;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.posts-entry h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.posts-entry p {
+  margin: 0.35rem 0 0;
+  color: #444;
+  font-size: 0.9375rem;
+}
+
+.posts-article {
+  max-width: 39rem;
+}
+
+.posts-article > header {
+  gap: 1rem 1.5rem;
+  margin-block-end: 1.25rem;
+}
+
+.posts-article h1 {
+  flex: 1 1 21rem;
+  font: 400 clamp(2rem, 5.5vw, 3rem)/1.1 Charter, Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.posts-article article {
+  font: 400 1.125rem/1.72 Charter, Georgia, serif;
+}
+
+.post-intro {
+  margin-block-end: 2.15rem;
+  padding-block-end: 1.5rem;
+  border-block-end: 1px solid #ddd;
+  font-family: system-ui, sans-serif;
+}
+
+.post-intro p {
+  margin: 0.5rem 0 0;
+  color: #444;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.posts-article article h2 {
+  margin: 2.35rem 0 0.65rem;
+  font: 400 1.75rem/1.2 Charter, Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.posts-article article h3 {
+  margin: 1.4rem 0 0.35rem;
+  font: 600 0.9375rem/1.45 system-ui, sans-serif;
+}
+
+@media (max-width: 30rem) {
+  .posts-entry {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .posts-article article {
+    font-size: 1.0625rem;
+  }
+}
