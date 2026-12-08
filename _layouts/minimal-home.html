@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }}</title>
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <style>
+      body {
+        margin: 0;
+        background: #fff;
+        color: #000;
+        font: 1rem/1.55 system-ui, sans-serif;
+      }
+
+      main {
+        max-width: 33rem;
+        margin-inline: auto;
+        padding: clamp(3.5rem, 9vw, 6.5rem) 1.5rem 3rem;
+      }
+
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.5rem 1.5rem;
+        margin-bottom: 2rem;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 1.25rem;
+        font-weight: 550;
+        line-height: 1.3;
+      }
+
+      p {
+        margin: 0 0 1.25rem;
+      }
+
+      a {
+        color: inherit;
+        text-underline-offset: 0.18em;
+      }
+
+      a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>{{ page.title | escape }}</h1>
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      </header>
+      {{ content }}
+    </main>
+  </body>
+</html>
