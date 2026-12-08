@@ -108,38 +108,22 @@
       }
       {% endif %}
     </style>
-    {% if page.posts_view %}
-    <link rel="stylesheet" href="{{ '/assets/css/posts.css' | relative_url }}">
-    {% endif %}
   </head>
   <body>
-    <main{% if page.posts_view %} class="posts-{{ page.posts_view }}"{% endif %}>
+    <main>
       <header>
-        <h1 id="page-title">{{ page.title | escape }}</h1>
+        <h1>{{ page.title | escape }}</h1>
         <nav aria-label="Site">
           {% if page.url == '/' %}
           <a href="{{ '/cv/' | relative_url }}">Past Work</a>
           {% else %}
           <a href="{{ '/' | relative_url }}">Home</a>
           {% endif %}
-          {% unless page.url == '/posts/' %}
-          <a href="{{ '/posts/' | relative_url }}">Posts</a>
-          {% endunless %}
         </nav>
       </header>
-      {% if page.posts_view == 'article' %}
-      <article class="page-content" aria-labelledby="page-title">
-        <div class="post-intro">
-          <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time>
-          <p>{{ page.description | escape }}</p>
-        </div>
-        {{ content }}
-      </article>
-      {% else %}
       <div class="page-content">
         {{ content }}
       </div>
-      {% endif %}
     </main>
   </body>
 </html>
